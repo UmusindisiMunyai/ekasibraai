@@ -13,6 +13,10 @@
   gap: 16px;
 }
 
+.game-header {
+  flex-wrap: wrap;
+}
+
 .game-label,
 .mission-label,
 .game-footer {
@@ -33,6 +37,7 @@
 
 .mission-label {
   text-align: right;
+  overflow-wrap: anywhere;
 }
 
 .game-world {
@@ -56,4 +61,24 @@
 
 .game-footer {
   flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .game {
+    width: 92%;
+    padding: 20px 0;
+  }
+
+  .game-header,
+  .game-footer {
+    align-items: flex-start;
+  }
+
+  .mission-label {
+    text-align: left;
+  }
+
+  .game-world {
+    min-height: 300px;
+  }
 }
